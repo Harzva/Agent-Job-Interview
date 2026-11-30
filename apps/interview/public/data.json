@@ -145,23 +145,24 @@
         },
         {
           "id": "ds_a254c49f19",
-          "title": "Agent数据策略工程师（芯片/安全/游戏等）",
+          "title": "Agent数据策略工程师（芯片/安全/游戏/具身等）",
           "salary": "官方未公开",
           "location": "北京",
           "level": "中高级",
           "tags": [
             "Agent",
             "数据策略",
-            "芯片"
+            "芯片",
+            "具身智能"
           ],
-          "description": "Agent数据策略工程师（芯片/安全/游戏等），来自 DeepSeek 官方招聘页，关注大模型、Agent、工程平台或业务系统的真实落地。",
+          "description": "Agent数据策略工程师（芯片/安全/游戏/具身等），来自 DeepSeek 官方招聘页，关注大模型、Agent、工程平台或业务系统的真实落地。",
           "source": {
             "company": "DeepSeek",
             "sourceName": "DeepSeek 官方招聘页（Moka）",
             "sourceUrl": "https://app.mokahr.com/social-recruitment/high-flyer/140576#/jobs",
             "evidenceUrl": "https://app.mokahr.com/social-recruitment/high-flyer/140576#/jobs",
             "firstSeenAt": "2026-06-24",
-            "snapshotDate": "2026-10-30",
+            "snapshotDate": "2026-11-30",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 DeepSeek 官方 Moka 招聘页同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -175,9 +176,9 @@
             "Agent",
             "数据策略",
             "芯片",
+            "具身智能",
             "数据闭环",
-            "评测体系",
-            "工程实现"
+            "评测体系"
           ]
         },
         {
@@ -6540,45 +6541,6 @@
           ]
         },
         {
-          "id": "mm_7674980747073095986",
-          "title": "大模型算法工程师-2028届实习",
-          "salary": "官方未公开",
-          "location": "北京/上海",
-          "level": "中高级",
-          "tags": [
-            "实习",
-            "校招",
-            "Agent",
-            "大模型",
-            "算法研究"
-          ],
-          "description": "- LLM / MLLM 的预训练、后训练、对齐和能力增强； - 围绕推理、代码、agent、长上下文、多模态等方向，设计数据、训练和评测方案； - 分析模型能力变化，定位数据、训练策略、reward、推理策略等因素的影响； - 与算法、数",
-          "source": {
-            "company": "MiniMax",
-            "sourceName": "MiniMax 校招官网（飞书）",
-            "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/379481/position/detail/7674980747073095986",
-            "evidenceUrl": "https://www.minimaxi.com/careers",
-            "firstSeenAt": "2026-08-17",
-            "snapshotDate": "2026-11-30",
-            "status": "open",
-            "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
-          },
-          "questionCategories": [
-            "data_strategy",
-            "engineering",
-            "algo_rl",
-            "system"
-          ],
-          "questionFocus": [
-            "实习",
-            "校招",
-            "Agent",
-            "大模型",
-            "算法研究",
-            "数据闭环"
-          ]
-        },
-        {
           "id": "mm_7674978198362605875",
           "title": "大模型算法工程师-预训练-日常实习",
           "salary": "官方未公开",
@@ -7744,45 +7706,6 @@
           ]
         },
         {
-          "id": "mm_7568458077637577001",
-          "title": "大模型算法工程师-日常实习",
-          "salary": "官方未公开",
-          "location": "上海/北京",
-          "level": "中高级",
-          "tags": [
-            "实习",
-            "校招",
-            "大模型",
-            "算法研究",
-            "基础设施"
-          ],
-          "description": "研发超大规模基础模型（LLM&MLLM），并进行极致的系统优化；",
-          "source": {
-            "company": "MiniMax",
-            "sourceName": "MiniMax 校招官网（飞书）",
-            "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/379481/position/detail/7568458077637577001",
-            "evidenceUrl": "https://www.minimaxi.com/careers",
-            "firstSeenAt": "2025-11-03",
-            "snapshotDate": "2026-11-30",
-            "status": "open",
-            "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
-          },
-          "questionCategories": [
-            "engineering",
-            "algo_rl",
-            "system",
-            "behavior"
-          ],
-          "questionFocus": [
-            "实习",
-            "校招",
-            "大模型",
-            "算法研究",
-            "基础设施",
-            "工程实现"
-          ]
-        },
-        {
           "id": "mm_7568457243662829830",
           "title": "大模型算法工程师-数据",
           "salary": "官方未公开",
@@ -7935,6 +7858,83 @@
             "大模型",
             "数据策略",
             "全栈",
+            "数据闭环"
+          ]
+        },
+        {
+          "id": "mm_7508644072077674778",
+          "title": "服务器系统实习生",
+          "salary": "官方未公开",
+          "location": "北京/上海",
+          "level": "开放岗位",
+          "tags": [
+            "实习",
+            "校招",
+            "大模型",
+            "基础设施"
+          ],
+          "description": "1. 参与公司基础架构的设计与实现，包括但不限于集群建设、网络治理、系统调优等； 2. 协助优化业务使用体验，定位和解决高并发场景下的性能瓶颈和稳定性问题； 3. 参与AI基础设施建设，包括模型训练框架优化、推理服务部署、异构计算资源调度等",
+          "source": {
+            "company": "MiniMax",
+            "sourceName": "MiniMax 校招官网（飞书）",
+            "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/379481/position/detail/7508644072077674778",
+            "evidenceUrl": "https://www.minimaxi.com/careers",
+            "firstSeenAt": "2025-05-26",
+            "snapshotDate": "2026-11-30",
+            "status": "open",
+            "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
+          },
+          "questionCategories": [
+            "engineering",
+            "algo_rl",
+            "system",
+            "behavior"
+          ],
+          "questionFocus": [
+            "实习",
+            "校招",
+            "大模型",
+            "基础设施",
+            "工程实现",
+            "系统落地"
+          ]
+        },
+        {
+          "id": "mm_7505309900911053065",
+          "title": "机器学习系统研发实习生",
+          "salary": "官方未公开",
+          "location": "北京/上海",
+          "level": "中高级",
+          "tags": [
+            "正式",
+            "校招",
+            "大模型",
+            "算法研究",
+            "数据策略"
+          ],
+          "description": "- 支撑大规模模型研发，需要解决任务排队、GPU 利用率不足、分布式故障等一系列系统问题。 - 我们希望让算法同学更快开始实验，让训练任务稳定运行，也让每一份算力发挥更大价值。你将参与 MiniMax 机器学习平台研发，深入任务调度、资源管",
+          "source": {
+            "company": "MiniMax",
+            "sourceName": "MiniMax 校招官网（飞书）",
+            "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/379481/position/detail/7505309900911053065",
+            "evidenceUrl": "https://www.minimaxi.com/careers",
+            "firstSeenAt": "2025-05-17",
+            "snapshotDate": "2026-11-30",
+            "status": "open",
+            "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
+          },
+          "questionCategories": [
+            "data_strategy",
+            "engineering",
+            "algo_rl",
+            "system"
+          ],
+          "questionFocus": [
+            "正式",
+            "校招",
+            "大模型",
+            "算法研究",
+            "数据策略",
             "数据闭环"
           ]
         }
