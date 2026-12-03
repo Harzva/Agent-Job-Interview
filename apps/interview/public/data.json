@@ -9,6 +9,40 @@
       "gradient": "from-[#0EA5E9] to-[#06B6D4]",
       "jobs": [
         {
+          "id": "ds_679d24aee6",
+          "title": "Agent 平台开发工程师",
+          "salary": "官方未公开",
+          "location": "北京/杭州",
+          "level": "中高级",
+          "tags": [
+            "Agent"
+          ],
+          "description": "Agent 平台开发工程师，来自 DeepSeek 官方招聘页，关注大模型、Agent、工程平台或业务系统的真实落地。",
+          "source": {
+            "company": "DeepSeek",
+            "sourceName": "DeepSeek 官方招聘页（Moka）",
+            "sourceUrl": "https://app.mokahr.com/social-recruitment/high-flyer/140576#/jobs",
+            "evidenceUrl": "https://app.mokahr.com/social-recruitment/high-flyer/140576#/jobs",
+            "firstSeenAt": "2026-06-24",
+            "snapshotDate": "2026-12-01",
+            "status": "open",
+            "note": "岗位由 GitHub Actions 从 DeepSeek 官方 Moka 招聘页同步；岗位状态、薪资和 JD 细节以官方页面为准。"
+          },
+          "questionCategories": [
+            "engineering",
+            "algo_rl",
+            "behavior"
+          ],
+          "questionFocus": [
+            "Agent",
+            "工程实现",
+            "系统落地",
+            "模型训练",
+            "算法推理",
+            "项目复盘"
+          ]
+        },
+        {
           "id": "ds_c039580c0a",
           "title": "大模型训练/推理框架工程师",
           "salary": "官方未公开",
@@ -45,15 +79,16 @@
         },
         {
           "id": "ds_9e58be343c",
-          "title": "多模态理解（数据/算法）研究员",
+          "title": "多模态理解（数据/算法/具身）研究员",
           "salary": "官方未公开",
           "location": "杭州/北京",
           "level": "高级",
           "tags": [
             "算法研究",
-            "数据策略"
+            "数据策略",
+            "具身智能"
           ],
-          "description": "多模态理解（数据/算法）研究员，来自 DeepSeek 官方招聘页，关注大模型、Agent、工程平台或业务系统的真实落地。",
+          "description": "多模态理解（数据/算法/具身）研究员，来自 DeepSeek 官方招聘页，关注大模型、Agent、工程平台或业务系统的真实落地。",
           "source": {
             "company": "DeepSeek",
             "sourceName": "DeepSeek 官方招聘页（Moka）",
@@ -72,10 +107,10 @@
           "questionFocus": [
             "算法研究",
             "数据策略",
+            "具身智能",
             "数据闭环",
             "评测体系",
-            "模型训练",
-            "算法推理"
+            "模型训练"
           ]
         },
         {
@@ -94,7 +129,7 @@
             "sourceUrl": "https://app.mokahr.com/social-recruitment/high-flyer/140576#/jobs",
             "evidenceUrl": "https://app.mokahr.com/social-recruitment/high-flyer/140576#/jobs",
             "firstSeenAt": "2026-06-24",
-            "snapshotDate": "2026-11-06",
+            "snapshotDate": "2026-12-01",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 DeepSeek 官方 Moka 招聘页同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -2700,7 +2735,7 @@
             "sourceUrl": "https://app.mokahr.com/apply/moonshot/148506#/jobs",
             "evidenceUrl": "https://careers.kimi.com/",
             "firstSeenAt": "2026-11-21",
-            "snapshotDate": "2026-12-01",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 Kimi 官方 Moka 招聘页同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -2735,7 +2770,7 @@
             "sourceUrl": "https://app.mokahr.com/apply/moonshot/148506#/jobs",
             "evidenceUrl": "https://careers.kimi.com/",
             "firstSeenAt": "2026-11-21",
-            "snapshotDate": "2026-12-01",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 Kimi 官方 Moka 招聘页同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -2770,7 +2805,7 @@
             "sourceUrl": "https://app.mokahr.com/apply/moonshot/148506#/jobs",
             "evidenceUrl": "https://careers.kimi.com/",
             "firstSeenAt": "2026-11-03",
-            "snapshotDate": "2026-12-01",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 Kimi 官方 Moka 招聘页同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -2801,7 +2836,7 @@
             "sourceUrl": "https://app.mokahr.com/apply/moonshot/148506#/jobs",
             "evidenceUrl": "https://careers.kimi.com/",
             "firstSeenAt": "2026-06-24",
-            "snapshotDate": "2026-12-01",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 Kimi 官方 Moka 招聘页同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -2837,7 +2872,7 @@
             "sourceUrl": "https://app.mokahr.com/apply/moonshot/148506#/jobs",
             "evidenceUrl": "https://careers.kimi.com/",
             "firstSeenAt": "2026-05-21",
-            "snapshotDate": "2026-12-01",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 Kimi 官方 Moka 招聘页同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -2871,7 +2906,7 @@
             "sourceUrl": "https://app.mokahr.com/apply/moonshot/148506#/jobs",
             "evidenceUrl": "https://careers.kimi.com/",
             "firstSeenAt": "2026-06-30",
-            "snapshotDate": "2026-12-01",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 Kimi 官方 Moka 招聘页同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -2907,7 +2942,7 @@
             "sourceUrl": "https://app.mokahr.com/apply/moonshot/148506#/jobs",
             "evidenceUrl": "https://careers.kimi.com/",
             "firstSeenAt": "2026-05-21",
-            "snapshotDate": "2026-12-01",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 Kimi 官方 Moka 招聘页同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -2944,7 +2979,7 @@
             "sourceUrl": "https://app.mokahr.com/apply/moonshot/148506#/jobs",
             "evidenceUrl": "https://careers.kimi.com/",
             "firstSeenAt": "2026-05-21",
-            "snapshotDate": "2026-12-01",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 Kimi 官方 Moka 招聘页同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -2978,7 +3013,7 @@
             "sourceUrl": "https://app.mokahr.com/apply/moonshot/148506#/jobs",
             "evidenceUrl": "https://careers.kimi.com/",
             "firstSeenAt": "2026-05-21",
-            "snapshotDate": "2026-12-01",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 Kimi 官方 Moka 招聘页同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -3010,7 +3045,7 @@
             "sourceUrl": "https://app.mokahr.com/apply/moonshot/148506#/jobs",
             "evidenceUrl": "https://careers.kimi.com/",
             "firstSeenAt": "2026-05-21",
-            "snapshotDate": "2026-12-01",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 Kimi 官方 Moka 招聘页同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -3060,7 +3095,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/index/position/detail/7712674789756782858",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-11-27",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -3099,7 +3134,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/index/position/detail/7706816033893615935",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-11-11",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -3138,7 +3173,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/index/position/detail/7706755326892198195",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-11-11",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -3177,7 +3212,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/index/position/detail/7703546588224211263",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-11-02",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -3216,7 +3251,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/index/position/detail/7702333915021216010",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-10-30",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -3255,7 +3290,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/index/position/detail/7701628894839933210",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-10-28",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -3294,7 +3329,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/index/position/detail/7700892243741575450",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-10-26",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -3333,7 +3368,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/index/position/detail/7700060745920825654",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-10-24",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -3372,7 +3407,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/index/position/detail/7699755111263045915",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-10-23",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -3411,7 +3446,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/index/position/detail/7699693436584495410",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-10-23",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -3450,7 +3485,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/index/position/detail/7699463049644443940",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-10-22",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -3489,7 +3524,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/index/position/detail/7698998278890080521",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-10-21",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -3528,7 +3563,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/index/position/detail/7698996925245327626",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-10-21",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -3567,7 +3602,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/index/position/detail/7698975666025105700",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-10-21",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -3606,7 +3641,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/index/position/detail/7696412591447509291",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-10-14",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -3645,7 +3680,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/index/position/detail/7696078040379558207",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-10-13",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -3684,7 +3719,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/index/position/detail/7694583567699446026",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-10-09",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -3723,7 +3758,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/index/position/detail/7694269153112262922",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-10-08",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -3761,7 +3796,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/index/position/detail/7686033283003812102",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-09-16",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -3798,7 +3833,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/index/position/detail/7686030333406054683",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-09-16",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -3836,7 +3871,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/index/position/detail/7683421808050063626",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-09-09",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -3875,7 +3910,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/index/position/detail/7681684476556790058",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-09-04",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -3914,7 +3949,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/index/position/detail/7681683833419532554",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-09-04",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -3953,7 +3988,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/index/position/detail/7681565559078996251",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-09-04",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -3992,7 +4027,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/index/position/detail/7681517111994403126",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-09-04",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -4031,7 +4066,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/index/position/detail/7679036870903286054",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-08-28",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -4070,7 +4105,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/index/position/detail/7675569100701518122",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-08-19",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -4109,7 +4144,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/index/position/detail/7673790227559385398",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-08-14",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -4148,7 +4183,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/index/position/detail/7672238359478159679",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-08-10",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -4187,7 +4222,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/index/position/detail/7671304935124240690",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-08-07",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -4226,7 +4261,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/index/position/detail/7670833481375402246",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-08-06",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -4264,7 +4299,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/index/position/detail/7669691866238142746",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-08-03",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -4303,7 +4338,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/index/position/detail/7663384813328730404",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-07-17",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -4342,7 +4377,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/index/position/detail/7663382571132471558",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-07-17",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -4381,7 +4416,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/index/position/detail/7663024680303872306",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-07-16",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -4420,7 +4455,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/index/position/detail/7657839836636743977",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-07-02",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -4459,7 +4494,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/index/position/detail/7655670314441902345",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-06-26",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -4498,7 +4533,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/index/position/detail/7655546603629922610",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-06-26",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -4537,7 +4572,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/index/position/detail/7655214771168020742",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-06-25",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -4576,7 +4611,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/index/position/detail/7654150208464668971",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-06-22",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -4615,7 +4650,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/index/position/detail/7654139922979440923",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-06-22",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -4632,84 +4667,6 @@
             "算法研究",
             "数据策略",
             "数据闭环"
-          ]
-        },
-        {
-          "id": "mm_7651601796776216851",
-          "title": "Senior 前端开发工程师-开放平台",
-          "salary": "官方未公开",
-          "location": "北京/上海",
-          "level": "中高级",
-          "tags": [
-            "全职",
-            "社招",
-            "大模型",
-            "数据策略",
-            "前端"
-          ],
-          "description": "- 负责开放平台前端团队的整体管理与梯队建设，制定技术方向，推动工程规范落地，培养核心骨干，打造高效、自驱的前端团队。 - 主导开放平台面向开发者的全链路前端架构设计与技术演进，覆盖 API 控制台、开发者文档站、Playground、SD",
-          "source": {
-            "company": "MiniMax",
-            "sourceName": "MiniMax 社招官网（飞书）",
-            "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/index/position/detail/7651601796776216851",
-            "evidenceUrl": "https://www.minimaxi.com/careers",
-            "firstSeenAt": "2026-06-15",
-            "snapshotDate": "2026-12-02",
-            "status": "open",
-            "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
-          },
-          "questionCategories": [
-            "data_strategy",
-            "product",
-            "engineering",
-            "system"
-          ],
-          "questionFocus": [
-            "全职",
-            "社招",
-            "大模型",
-            "数据策略",
-            "前端",
-            "数据闭环"
-          ]
-        },
-        {
-          "id": "mm_7651601796775069971",
-          "title": "Agent测试开发工程师-支付",
-          "salary": "官方未公开",
-          "location": "北京/上海",
-          "level": "中高级",
-          "tags": [
-            "全职",
-            "社招",
-            "Agent",
-            "大模型",
-            "测试开发"
-          ],
-          "description": "MiniMax 是国内头部大模型公司，开放平台是商业化的核心战场。Token 是大模型公司的\"货币\"——怎么让开发者用起来、怎么让企业愿意付费、怎么设计商业模式让收入规模化，是现在以及未来大模型服务最需要回答的问题。而账号体系是用户与公司建",
-          "source": {
-            "company": "MiniMax",
-            "sourceName": "MiniMax 社招官网（飞书）",
-            "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/index/position/detail/7651601796775069971",
-            "evidenceUrl": "https://www.minimaxi.com/careers",
-            "firstSeenAt": "2026-06-15",
-            "snapshotDate": "2026-12-02",
-            "status": "open",
-            "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
-          },
-          "questionCategories": [
-            "product",
-            "engineering",
-            "algo_rl",
-            "system"
-          ],
-          "questionFocus": [
-            "全职",
-            "社招",
-            "Agent",
-            "大模型",
-            "测试开发",
-            "产品策略"
           ]
         },
         {
@@ -4732,7 +4689,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/index/position/detail/7649737348046113060",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-06-10",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -4771,7 +4728,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/index/position/detail/7644858427722500415",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-05-28",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -4810,7 +4767,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/index/position/detail/7644834917046667539",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-05-28",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -4849,7 +4806,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/index/position/detail/7644454219160439090",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-05-27",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -4888,7 +4845,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/index/position/detail/7641891406751287603",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-05-20",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -4927,7 +4884,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/index/position/detail/7641148041870117126",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-05-18",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -4966,7 +4923,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/index/position/detail/7641124619067410697",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-05-18",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -5005,7 +4962,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/index/position/detail/7641118825673247027",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-05-18",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -5044,7 +5001,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/index/position/detail/7641108307957270820",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-05-18",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -5083,7 +5040,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/index/position/detail/7638320102106040627",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-05-10",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -5122,7 +5079,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/index/position/detail/7637364748019583275",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-05-08",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -5139,6 +5096,83 @@
             "算法研究",
             "数据策略",
             "数据闭环"
+          ]
+        },
+        {
+          "id": "mm_7637362947051751707",
+          "title": "大模型技术PM",
+          "salary": "官方未公开",
+          "location": "北京/上海",
+          "level": "开放岗位",
+          "tags": [
+            "全职",
+            "社招",
+            "大模型",
+            "算法研究",
+            "产品策略"
+          ],
+          "description": "1. 针对大模型时代各类模型内外需求, 负责模型落地过程中的产品与工程设计、需求对接与排期等。 2. 从模型效果侧出发，优化整体系统架构。 3. 构建大模型原生的大规模基建和系统。 4. 推动基于大模型的MAAS系统设计&搭建。 5. 针对",
+          "source": {
+            "company": "MiniMax",
+            "sourceName": "MiniMax 社招官网（飞书）",
+            "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/index/position/detail/7637362947051751707",
+            "evidenceUrl": "https://www.minimaxi.com/careers",
+            "firstSeenAt": "2026-05-08",
+            "snapshotDate": "2026-12-03",
+            "status": "open",
+            "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
+          },
+          "questionCategories": [
+            "product",
+            "engineering",
+            "algo_rl",
+            "system"
+          ],
+          "questionFocus": [
+            "全职",
+            "社招",
+            "大模型",
+            "算法研究",
+            "产品策略",
+            "需求拆解"
+          ]
+        },
+        {
+          "id": "mm_7636745615666727209",
+          "title": "TPM, Research & Engineering",
+          "salary": "官方未公开",
+          "location": "北京/上海",
+          "level": "开放岗位",
+          "tags": [
+            "全职",
+            "社招",
+            "大模型",
+            "数据策略"
+          ],
+          "description": "关于这个角色： 你将深度嵌入 MiniMax 的 Research & Engineering 组织，覆盖预训练、后训练、对齐、推理优化、评估体系等多个方向。这是一个 0-to-1 的角色——你需要关于这个角色： 1. 你将深度嵌入 Min",
+          "source": {
+            "company": "MiniMax",
+            "sourceName": "MiniMax 社招官网（飞书）",
+            "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/index/position/detail/7636745615666727209",
+            "evidenceUrl": "https://www.minimaxi.com/careers",
+            "firstSeenAt": "2026-05-06",
+            "snapshotDate": "2026-12-03",
+            "status": "open",
+            "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
+          },
+          "questionCategories": [
+            "data_strategy",
+            "engineering",
+            "algo_rl",
+            "system"
+          ],
+          "questionFocus": [
+            "全职",
+            "社招",
+            "大模型",
+            "数据策略",
+            "数据闭环",
+            "评测体系"
           ]
         },
         {
@@ -5161,7 +5195,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/379481/position/detail/7712681025038174483",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-11-27",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -5200,7 +5234,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/379481/position/detail/7711270034727913791",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-11-23",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -5239,7 +5273,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/379481/position/detail/7711269970505042230",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-11-23",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -5278,7 +5312,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/379481/position/detail/7711268974563133734",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-11-23",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -5316,7 +5350,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/379481/position/detail/7709452370371365183",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-11-18",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -5355,7 +5389,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/379481/position/detail/7706473880093526298",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-11-10",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -5394,7 +5428,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/379481/position/detail/7706074101584824614",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-11-09",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -5433,7 +5467,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/379481/position/detail/7705268557953009971",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-11-07",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -5472,7 +5506,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/379481/position/detail/7705247320660887844",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-11-07",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -5511,7 +5545,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/379481/position/detail/7705026511196113203",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-11-07",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -5550,7 +5584,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/379481/position/detail/7705011825713613106",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-11-07",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -5589,7 +5623,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/379481/position/detail/7704222782054271283",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-11-04",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -5628,7 +5662,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/379481/position/detail/7700908077414926618",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-10-26",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -5667,7 +5701,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/379481/position/detail/7699757269604944169",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-10-23",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -5706,7 +5740,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/379481/position/detail/7699747334557190436",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-10-23",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -5745,7 +5779,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/379481/position/detail/7697184037245241609",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-10-16",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -5784,7 +5818,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/379481/position/detail/7697180679306201387",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-10-16",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -5823,7 +5857,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/379481/position/detail/7695778489962563903",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-10-12",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -5862,7 +5896,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/379481/position/detail/7686409262847822123",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-09-17",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -5901,7 +5935,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/379481/position/detail/7685301565117532458",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-09-14",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -5940,7 +5974,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/379481/position/detail/7685277183518427419",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-09-14",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -5979,7 +6013,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/379481/position/detail/7683070096784918830",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-09-08",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -6018,7 +6052,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/379481/position/detail/7683006429335570697",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-09-08",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -6057,7 +6091,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/379481/position/detail/7683006384095807798",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-09-08",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -6096,7 +6130,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/379481/position/detail/7682787337483389238",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-09-07",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -6135,7 +6169,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/379481/position/detail/7682786920195836186",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-09-07",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -6174,7 +6208,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/379481/position/detail/7682703190769305910",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-09-07",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -6213,7 +6247,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/379481/position/detail/7682701718954953011",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-09-07",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -6252,7 +6286,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/379481/position/detail/7681599148466571566",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-09-04",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -6291,7 +6325,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/379481/position/detail/7678343729174350086",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-08-26",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -6330,7 +6364,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/379481/position/detail/7676446019848030473",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-08-21",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -6369,7 +6403,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/379481/position/detail/7676444701512616234",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-08-21",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -6408,7 +6442,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/379481/position/detail/7676444498239670582",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-08-21",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -6447,7 +6481,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/379481/position/detail/7676403629650381107",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-08-21",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -6486,7 +6520,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/379481/position/detail/7674978198362605875",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-08-17",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -6525,7 +6559,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/379481/position/detail/7674892110819428617",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-08-17",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -6563,7 +6597,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/379481/position/detail/7673498877026814258",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-08-13",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -6602,7 +6636,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/379481/position/detail/7670838753011550507",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-08-06",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -6641,7 +6675,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/379481/position/detail/7663392882951014666",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-07-17",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -6680,7 +6714,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/379481/position/detail/7662376183711222058",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-07-14",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -6719,7 +6753,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/379481/position/detail/7662375990605908265",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-07-14",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -6757,7 +6791,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/379481/position/detail/7662375475701188905",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-07-14",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -6796,7 +6830,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/379481/position/detail/7659321008591259946",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-07-06",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -6835,7 +6869,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/379481/position/detail/7657847492860037414",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-07-02",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -6874,7 +6908,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/379481/position/detail/7657846664309229867",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-07-02",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -6913,7 +6947,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/379481/position/detail/7657843944982956297",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-07-02",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -6952,7 +6986,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/379481/position/detail/7657839993293064484",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-07-02",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -6990,7 +7024,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/379481/position/detail/7657835978120235315",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-07-02",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -7029,7 +7063,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/379481/position/detail/7655253685333936403",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-06-25",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -7068,7 +7102,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/379481/position/detail/7654500111376156964",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-06-23",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -7107,7 +7141,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/379481/position/detail/7649312621921339691",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-06-09",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -7146,7 +7180,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/379481/position/detail/7647829106008557851",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-06-05",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -7184,7 +7218,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/379481/position/detail/7647466283487332651",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-06-04",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -7223,7 +7257,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/379481/position/detail/7637357280128862527",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-05-08",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -7262,7 +7296,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/379481/position/detail/7637054653180021038",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-05-07",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -7301,7 +7335,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/379481/position/detail/7633405814624373030",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-04-27",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -7339,7 +7373,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/379481/position/detail/7625999641696667914",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-04-07",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -7378,7 +7412,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/379481/position/detail/7604792657089366323",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-02-09",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -7417,7 +7451,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/379481/position/detail/7593287126134491434",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-01-09",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -7456,7 +7490,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/379481/position/detail/7573988660926105902",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2025-11-18",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -7495,7 +7529,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/379481/position/detail/7573984779819010313",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2025-11-18",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -7534,7 +7568,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/379481/position/detail/7573981542068144410",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2025-11-18",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -7573,7 +7607,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/379481/position/detail/7573261059323316516",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2025-11-16",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -7612,7 +7646,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/379481/position/detail/7568711957404404009",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2025-11-04",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -7651,7 +7685,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/379481/position/detail/7568457243662829830",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2025-11-03",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -7690,7 +7724,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/379481/position/detail/7566935487341201705",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2025-10-30",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -7729,7 +7763,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/379481/position/detail/7560558565114546473",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2025-10-13",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -7768,7 +7802,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/379481/position/detail/7514653361226008844",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2025-06-11",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -7806,7 +7840,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/379481/position/detail/7508644072077674778",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2025-05-26",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -7845,7 +7879,7 @@
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/379481/position/detail/7505309900911053065",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2025-05-17",
-            "snapshotDate": "2026-12-02",
+            "snapshotDate": "2026-12-03",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
