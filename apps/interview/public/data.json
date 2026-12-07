@@ -2735,7 +2735,7 @@
             "sourceUrl": "https://app.mokahr.com/apply/moonshot/148506#/jobs",
             "evidenceUrl": "https://careers.kimi.com/",
             "firstSeenAt": "2026-11-21",
-            "snapshotDate": "2026-12-06",
+            "snapshotDate": "2026-12-07",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 Kimi 官方 Moka 招聘页同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -2770,7 +2770,7 @@
             "sourceUrl": "https://app.mokahr.com/apply/moonshot/148506#/jobs",
             "evidenceUrl": "https://careers.kimi.com/",
             "firstSeenAt": "2026-11-21",
-            "snapshotDate": "2026-12-06",
+            "snapshotDate": "2026-12-07",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 Kimi 官方 Moka 招聘页同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -2805,7 +2805,7 @@
             "sourceUrl": "https://app.mokahr.com/apply/moonshot/148506#/jobs",
             "evidenceUrl": "https://careers.kimi.com/",
             "firstSeenAt": "2026-11-03",
-            "snapshotDate": "2026-12-06",
+            "snapshotDate": "2026-12-07",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 Kimi 官方 Moka 招聘页同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -2836,7 +2836,7 @@
             "sourceUrl": "https://app.mokahr.com/apply/moonshot/148506#/jobs",
             "evidenceUrl": "https://careers.kimi.com/",
             "firstSeenAt": "2026-06-24",
-            "snapshotDate": "2026-12-06",
+            "snapshotDate": "2026-12-07",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 Kimi 官方 Moka 招聘页同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -2872,7 +2872,7 @@
             "sourceUrl": "https://app.mokahr.com/apply/moonshot/148506#/jobs",
             "evidenceUrl": "https://careers.kimi.com/",
             "firstSeenAt": "2026-05-21",
-            "snapshotDate": "2026-12-06",
+            "snapshotDate": "2026-12-07",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 Kimi 官方 Moka 招聘页同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -2906,7 +2906,7 @@
             "sourceUrl": "https://app.mokahr.com/apply/moonshot/148506#/jobs",
             "evidenceUrl": "https://careers.kimi.com/",
             "firstSeenAt": "2026-06-30",
-            "snapshotDate": "2026-12-06",
+            "snapshotDate": "2026-12-07",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 Kimi 官方 Moka 招聘页同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -2942,7 +2942,7 @@
             "sourceUrl": "https://app.mokahr.com/apply/moonshot/148506#/jobs",
             "evidenceUrl": "https://careers.kimi.com/",
             "firstSeenAt": "2026-05-21",
-            "snapshotDate": "2026-12-06",
+            "snapshotDate": "2026-12-07",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 Kimi 官方 Moka 招聘页同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -2979,7 +2979,7 @@
             "sourceUrl": "https://app.mokahr.com/apply/moonshot/148506#/jobs",
             "evidenceUrl": "https://careers.kimi.com/",
             "firstSeenAt": "2026-05-21",
-            "snapshotDate": "2026-12-06",
+            "snapshotDate": "2026-12-07",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 Kimi 官方 Moka 招聘页同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -3013,7 +3013,7 @@
             "sourceUrl": "https://app.mokahr.com/apply/moonshot/148506#/jobs",
             "evidenceUrl": "https://careers.kimi.com/",
             "firstSeenAt": "2026-05-21",
-            "snapshotDate": "2026-12-06",
+            "snapshotDate": "2026-12-07",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 Kimi 官方 Moka 招聘页同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -3045,7 +3045,7 @@
             "sourceUrl": "https://app.mokahr.com/apply/moonshot/148506#/jobs",
             "evidenceUrl": "https://careers.kimi.com/",
             "firstSeenAt": "2026-05-21",
-            "snapshotDate": "2026-12-06",
+            "snapshotDate": "2026-12-07",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 Kimi 官方 Moka 招聘页同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -5060,25 +5060,64 @@
           ]
         },
         {
-          "id": "mm_7638320102106040627",
-          "title": "10x Team 研究员",
+          "id": "mm_7716418976372754739",
+          "title": "大模型训练效能研发实习生",
           "salary": "官方未公开",
-          "location": "北京/上海/中国香港/旧金山/伦敦",
-          "level": "高级",
+          "location": "北京/上海",
+          "level": "中高级",
           "tags": [
-            "全职",
-            "社招",
-            "Agent",
+            "实习",
+            "校招",
             "大模型",
+            "算法研究",
             "数据策略"
           ],
-          "description": "关于 10x Team 我们正在组建 10x Team，一支汇聚各领域顶尖人才的团队。 过去几年，大模型在通用能力上完成了一次 10 倍跃迁。我们相信，同样的 10 倍变化也正在每一个具体行业中发生：当一个领域真正与世界级 AI 能力相遇，",
+          "description": "团队在做什么 大模型预训练是一场以月为单位的持续计算。决定产出效率的，往往不是模型能不能跑起来，而是每一卡时有没有变成模型进展：任务从提交到跑出第一个有效训练步要多久，Checkpoint 保存会不会拖慢训练，故障发生后能不能尽快恢复，失效",
           "source": {
             "company": "MiniMax",
-            "sourceName": "MiniMax 社招官网（飞书）",
-            "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/index/position/detail/7638320102106040627",
+            "sourceName": "MiniMax 校招官网（飞书）",
+            "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/379481/position/detail/7716418976372754739",
             "evidenceUrl": "https://www.minimaxi.com/careers",
-            "firstSeenAt": "2026-05-10",
+            "firstSeenAt": "2026-12-07",
+            "snapshotDate": "2026-12-07",
+            "status": "open",
+            "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
+          },
+          "questionCategories": [
+            "data_strategy",
+            "engineering",
+            "algo_rl",
+            "system"
+          ],
+          "questionFocus": [
+            "实习",
+            "校招",
+            "大模型",
+            "算法研究",
+            "数据策略",
+            "数据闭环"
+          ]
+        },
+        {
+          "id": "mm_7716418720097306930",
+          "title": "大模型存储研发实习生",
+          "salary": "官方未公开",
+          "location": "北京/上海",
+          "level": "中高级",
+          "tags": [
+            "实习",
+            "校招",
+            "大模型",
+            "算法研究",
+            "数据策略"
+          ],
+          "description": "关于我们 我们是一家 AI 大模型公司。训练数据如何高效读取、模型 Checkpoint 如何可靠保存和快速加载、大量 GPU 并发访问时如何保持稳定——这些问题都离不开存储。 存储平台团队负责公司 PB 级数据的存储与访问，建设和运营支撑",
+          "source": {
+            "company": "MiniMax",
+            "sourceName": "MiniMax 校招官网（飞书）",
+            "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/379481/position/detail/7716418720097306930",
+            "evidenceUrl": "https://www.minimaxi.com/careers",
+            "firstSeenAt": "2026-12-07",
             "snapshotDate": "2026-12-07",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
@@ -5090,10 +5129,10 @@
             "algo_rl"
           ],
           "questionFocus": [
-            "全职",
-            "社招",
-            "Agent",
+            "实习",
+            "校招",
             "大模型",
+            "算法研究",
             "数据策略",
             "数据闭环"
           ]
@@ -7741,83 +7780,6 @@
             "大模型",
             "数据策略",
             "全栈",
-            "数据闭环"
-          ]
-        },
-        {
-          "id": "mm_7508644072077674778",
-          "title": "服务器系统实习生",
-          "salary": "官方未公开",
-          "location": "北京/上海",
-          "level": "开放岗位",
-          "tags": [
-            "实习",
-            "校招",
-            "大模型",
-            "基础设施"
-          ],
-          "description": "1. 参与公司基础架构的设计与实现，包括但不限于集群建设、网络治理、系统调优等； 2. 协助优化业务使用体验，定位和解决高并发场景下的性能瓶颈和稳定性问题； 3. 参与AI基础设施建设，包括模型训练框架优化、推理服务部署、异构计算资源调度等",
-          "source": {
-            "company": "MiniMax",
-            "sourceName": "MiniMax 校招官网（飞书）",
-            "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/379481/position/detail/7508644072077674778",
-            "evidenceUrl": "https://www.minimaxi.com/careers",
-            "firstSeenAt": "2025-05-26",
-            "snapshotDate": "2026-12-07",
-            "status": "open",
-            "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
-          },
-          "questionCategories": [
-            "engineering",
-            "algo_rl",
-            "system",
-            "behavior"
-          ],
-          "questionFocus": [
-            "实习",
-            "校招",
-            "大模型",
-            "基础设施",
-            "工程实现",
-            "系统落地"
-          ]
-        },
-        {
-          "id": "mm_7505309900911053065",
-          "title": "机器学习系统研发实习生",
-          "salary": "官方未公开",
-          "location": "北京/上海",
-          "level": "中高级",
-          "tags": [
-            "正式",
-            "校招",
-            "大模型",
-            "算法研究",
-            "数据策略"
-          ],
-          "description": "- 支撑大规模模型研发，需要解决任务排队、GPU 利用率不足、分布式故障等一系列系统问题。 - 我们希望让算法同学更快开始实验，让训练任务稳定运行，也让每一份算力发挥更大价值。你将参与 MiniMax 机器学习平台研发，深入任务调度、资源管",
-          "source": {
-            "company": "MiniMax",
-            "sourceName": "MiniMax 校招官网（飞书）",
-            "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/379481/position/detail/7505309900911053065",
-            "evidenceUrl": "https://www.minimaxi.com/careers",
-            "firstSeenAt": "2025-05-17",
-            "snapshotDate": "2026-12-07",
-            "status": "open",
-            "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
-          },
-          "questionCategories": [
-            "data_strategy",
-            "engineering",
-            "algo_rl",
-            "system"
-          ],
-          "questionFocus": [
-            "正式",
-            "校招",
-            "大模型",
-            "算法研究",
-            "数据策略",
             "数据闭环"
           ]
         }
