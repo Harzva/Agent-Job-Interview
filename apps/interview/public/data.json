@@ -2720,6 +2720,42 @@
       "gradient": "from-[#7C3AED] to-[#22D3EE]",
       "jobs": [
         {
+          "id": "kimi_b5de71fca2",
+          "title": "Agent 产品工程师",
+          "salary": "官方未公开",
+          "location": "官方未标注",
+          "level": "中高级",
+          "tags": [
+            "Agent",
+            "产品策略"
+          ],
+          "description": "Agent 产品工程师，来自 Kimi / Moonshot AI 官方招聘页，关注大模型、Agent、工程平台或业务系统的真实落地。",
+          "source": {
+            "company": "Kimi / Moonshot AI",
+            "sourceName": "Kimi 官方招聘页（Moka）",
+            "sourceUrl": "https://app.mokahr.com/apply/moonshot/148506#/jobs",
+            "evidenceUrl": "https://careers.kimi.com/",
+            "firstSeenAt": "2026-12-09",
+            "snapshotDate": "2026-12-09",
+            "status": "open",
+            "note": "岗位由 GitHub Actions 从 Kimi 官方 Moka 招聘页同步；岗位状态、薪资和 JD 细节以官方页面为准。"
+          },
+          "questionCategories": [
+            "product",
+            "engineering",
+            "algo_rl",
+            "behavior"
+          ],
+          "questionFocus": [
+            "Agent",
+            "产品策略",
+            "需求拆解",
+            "工程实现",
+            "系统落地",
+            "模型训练"
+          ]
+        },
+        {
           "id": "kimi_08116f1912",
           "title": "大模型架构与系统协同设计研究员／工程师",
           "salary": "官方未公开",
@@ -2735,7 +2771,7 @@
             "sourceUrl": "https://app.mokahr.com/apply/moonshot/148506#/jobs",
             "evidenceUrl": "https://careers.kimi.com/",
             "firstSeenAt": "2026-11-21",
-            "snapshotDate": "2026-12-08",
+            "snapshotDate": "2026-12-09",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 Kimi 官方 Moka 招聘页同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -2770,7 +2806,7 @@
             "sourceUrl": "https://app.mokahr.com/apply/moonshot/148506#/jobs",
             "evidenceUrl": "https://careers.kimi.com/",
             "firstSeenAt": "2026-11-21",
-            "snapshotDate": "2026-12-08",
+            "snapshotDate": "2026-12-09",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 Kimi 官方 Moka 招聘页同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -2805,7 +2841,7 @@
             "sourceUrl": "https://app.mokahr.com/apply/moonshot/148506#/jobs",
             "evidenceUrl": "https://careers.kimi.com/",
             "firstSeenAt": "2026-11-03",
-            "snapshotDate": "2026-12-08",
+            "snapshotDate": "2026-12-09",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 Kimi 官方 Moka 招聘页同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -2836,7 +2872,7 @@
             "sourceUrl": "https://app.mokahr.com/apply/moonshot/148506#/jobs",
             "evidenceUrl": "https://careers.kimi.com/",
             "firstSeenAt": "2026-06-24",
-            "snapshotDate": "2026-12-08",
+            "snapshotDate": "2026-12-09",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 Kimi 官方 Moka 招聘页同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -2856,41 +2892,6 @@
           ]
         },
         {
-          "id": "kimi_b5de71fca2",
-          "title": "Kimi Agent Product Builder｜用户产品经理",
-          "salary": "官方未公开",
-          "location": "官方未标注",
-          "level": "中高级",
-          "tags": [
-            "Agent",
-            "产品策略"
-          ],
-          "description": "Kimi Agent Product Builder｜用户产品经理，来自 Kimi / Moonshot AI 官方招聘页，关注大模型、Agent、工程平台或业务系统的真实落地。",
-          "source": {
-            "company": "Kimi / Moonshot AI",
-            "sourceName": "Kimi 官方招聘页（Moka）",
-            "sourceUrl": "https://app.mokahr.com/apply/moonshot/148506#/jobs",
-            "evidenceUrl": "https://careers.kimi.com/",
-            "firstSeenAt": "2026-12-08",
-            "snapshotDate": "2026-12-08",
-            "status": "open",
-            "note": "岗位由 GitHub Actions 从 Kimi 官方 Moka 招聘页同步；岗位状态、薪资和 JD 细节以官方页面为准。"
-          },
-          "questionCategories": [
-            "product",
-            "algo_rl",
-            "behavior"
-          ],
-          "questionFocus": [
-            "Agent",
-            "产品策略",
-            "需求拆解",
-            "模型训练",
-            "算法推理",
-            "项目复盘"
-          ]
-        },
-        {
           "id": "kimi_4f53521e4c",
           "title": "AI Native 产品经理（C端 / Agent方向）",
           "salary": "官方未公开",
@@ -2907,7 +2908,7 @@
             "sourceUrl": "https://app.mokahr.com/apply/moonshot/148506#/jobs",
             "evidenceUrl": "https://careers.kimi.com/",
             "firstSeenAt": "2026-05-21",
-            "snapshotDate": "2026-12-08",
+            "snapshotDate": "2026-12-09",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 Kimi 官方 Moka 招聘页同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -2941,7 +2942,7 @@
             "sourceUrl": "https://app.mokahr.com/apply/moonshot/148506#/jobs",
             "evidenceUrl": "https://careers.kimi.com/",
             "firstSeenAt": "2026-06-30",
-            "snapshotDate": "2026-12-08",
+            "snapshotDate": "2026-12-09",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 Kimi 官方 Moka 招聘页同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -2977,7 +2978,7 @@
             "sourceUrl": "https://app.mokahr.com/apply/moonshot/148506#/jobs",
             "evidenceUrl": "https://careers.kimi.com/",
             "firstSeenAt": "2026-05-21",
-            "snapshotDate": "2026-12-08",
+            "snapshotDate": "2026-12-09",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 Kimi 官方 Moka 招聘页同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -3014,7 +3015,7 @@
             "sourceUrl": "https://app.mokahr.com/apply/moonshot/148506#/jobs",
             "evidenceUrl": "https://careers.kimi.com/",
             "firstSeenAt": "2026-05-21",
-            "snapshotDate": "2026-12-08",
+            "snapshotDate": "2026-12-09",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 Kimi 官方 Moka 招聘页同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -3048,7 +3049,7 @@
             "sourceUrl": "https://app.mokahr.com/apply/moonshot/148506#/jobs",
             "evidenceUrl": "https://careers.kimi.com/",
             "firstSeenAt": "2026-05-21",
-            "snapshotDate": "2026-12-08",
+            "snapshotDate": "2026-12-09",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 Kimi 官方 Moka 招聘页同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
@@ -3080,7 +3081,7 @@
             "sourceUrl": "https://app.mokahr.com/apply/moonshot/148506#/jobs",
             "evidenceUrl": "https://careers.kimi.com/",
             "firstSeenAt": "2026-05-21",
-            "snapshotDate": "2026-12-08",
+            "snapshotDate": "2026-12-09",
             "status": "open",
             "note": "岗位由 GitHub Actions 从 Kimi 官方 Moka 招聘页同步；岗位状态、薪资和 JD 细节以官方页面为准。"
           },
