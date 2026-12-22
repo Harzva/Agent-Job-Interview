@@ -5213,45 +5213,6 @@
           ]
         },
         {
-          "id": "mm_7641108307957270820",
-          "title": "AGI 服务端工程师-Talkie&星野",
-          "salary": "官方未公开",
-          "location": "北京/上海",
-          "level": "中高级",
-          "tags": [
-            "全职",
-            "社招",
-            "Agent",
-            "大模型",
-            "算法研究"
-          ],
-          "description": "我们是 MiniMax 产品研发团队。在这里，不只是做 Feature，而是在构建大模型与世界连接的新界面（Interface）、打造 SOTA 模型。 我们正在做的 - 多模态 Agent 矩阵： 打造 MiniMax Agent、海螺视",
-          "source": {
-            "company": "MiniMax",
-            "sourceName": "MiniMax 社招官网（飞书）",
-            "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/index/position/detail/7641108307957270820",
-            "evidenceUrl": "https://www.minimaxi.com/careers",
-            "firstSeenAt": "2026-05-18",
-            "snapshotDate": "2026-12-22",
-            "status": "open",
-            "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
-          },
-          "questionCategories": [
-            "data_strategy",
-            "product",
-            "engineering",
-            "algo_rl"
-          ],
-          "questionFocus": [
-            "全职",
-            "社招",
-            "Agent",
-            "大模型",
-            "算法研究",
-            "数据闭环"
-          ]
-        },
-        {
           "id": "mm_7719810432995395891",
           "title": "AI 模型能力与生态研究实习生",
           "salary": "官方未公开",
@@ -5327,45 +5288,6 @@
             "大模型",
             "产品策略",
             "需求拆解"
-          ]
-        },
-        {
-          "id": "mm_7716418976372754739",
-          "title": "大模型训练效能研发实习生",
-          "salary": "官方未公开",
-          "location": "北京/上海",
-          "level": "中高级",
-          "tags": [
-            "实习",
-            "校招",
-            "大模型",
-            "算法研究",
-            "数据策略"
-          ],
-          "description": "团队在做什么 大模型预训练是一场以月为单位的持续计算。决定产出效率的，往往不是模型能不能跑起来，而是每一卡时有没有变成模型进展：任务从提交到跑出第一个有效训练步要多久，Checkpoint 保存会不会拖慢训练，故障发生后能不能尽快恢复，失效",
-          "source": {
-            "company": "MiniMax",
-            "sourceName": "MiniMax 校招官网（飞书）",
-            "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/379481/position/detail/7716418976372754739",
-            "evidenceUrl": "https://www.minimaxi.com/careers",
-            "firstSeenAt": "2026-12-07",
-            "snapshotDate": "2026-12-22",
-            "status": "open",
-            "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
-          },
-          "questionCategories": [
-            "data_strategy",
-            "engineering",
-            "algo_rl",
-            "system"
-          ],
-          "questionFocus": [
-            "实习",
-            "校招",
-            "大模型",
-            "算法研究",
-            "数据策略",
-            "数据闭环"
           ]
         },
         {
@@ -7894,6 +7816,45 @@
             "大模型",
             "算法研究",
             "数据策略",
+            "数据闭环"
+          ]
+        },
+        {
+          "id": "mm_7568457243662829830",
+          "title": "大模型算法工程师-数据",
+          "salary": "官方未公开",
+          "location": "上海/北京",
+          "level": "中高级",
+          "tags": [
+            "实习",
+            "校招",
+            "Agent",
+            "大模型",
+            "算法研究"
+          ],
+          "description": "我们正在寻找一位热爱大模型、精通数据的同学，一起构建下一代智能体的数据系统。你将深入探索各类 Agent 脚手架和任务场景，进行数据分析与合成构造，深度参与模型训练与评测。",
+          "source": {
+            "company": "MiniMax",
+            "sourceName": "MiniMax 校招官网（飞书）",
+            "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/379481/position/detail/7568457243662829830",
+            "evidenceUrl": "https://www.minimaxi.com/careers",
+            "firstSeenAt": "2025-11-03",
+            "snapshotDate": "2026-12-22",
+            "status": "open",
+            "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
+          },
+          "questionCategories": [
+            "data_strategy",
+            "engineering",
+            "algo_rl",
+            "system"
+          ],
+          "questionFocus": [
+            "实习",
+            "校招",
+            "Agent",
+            "大模型",
+            "算法研究",
             "数据闭环"
           ]
         }
