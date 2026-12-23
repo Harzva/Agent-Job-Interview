@@ -7818,45 +7818,6 @@
             "数据策略",
             "数据闭环"
           ]
-        },
-        {
-          "id": "mm_7568457243662829830",
-          "title": "大模型算法工程师-数据",
-          "salary": "官方未公开",
-          "location": "上海/北京",
-          "level": "中高级",
-          "tags": [
-            "实习",
-            "校招",
-            "Agent",
-            "大模型",
-            "算法研究"
-          ],
-          "description": "我们正在寻找一位热爱大模型、精通数据的同学，一起构建下一代智能体的数据系统。你将深入探索各类 Agent 脚手架和任务场景，进行数据分析与合成构造，深度参与模型训练与评测。",
-          "source": {
-            "company": "MiniMax",
-            "sourceName": "MiniMax 校招官网（飞书）",
-            "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/379481/position/detail/7568457243662829830",
-            "evidenceUrl": "https://www.minimaxi.com/careers",
-            "firstSeenAt": "2025-11-03",
-            "snapshotDate": "2026-12-23",
-            "status": "open",
-            "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
-          },
-          "questionCategories": [
-            "data_strategy",
-            "engineering",
-            "algo_rl",
-            "system"
-          ],
-          "questionFocus": [
-            "实习",
-            "校招",
-            "Agent",
-            "大模型",
-            "算法研究",
-            "数据闭环"
-          ]
         }
       ],
       "questionCount": 80
