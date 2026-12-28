@@ -5213,45 +5213,6 @@
           ]
         },
         {
-          "id": "mm_7641118825673247027",
-          "title": "Agent 前端工程师-Talkie&星野",
-          "salary": "官方未公开",
-          "location": "北京/上海",
-          "level": "中高级",
-          "tags": [
-            "全职",
-            "社招",
-            "Agent",
-            "大模型",
-            "前端"
-          ],
-          "description": "- 关注 AGI 前沿技术进展，技术驱动产品与体验进步 - 定义、开发全球领先的 AI Agent / AI APP",
-          "source": {
-            "company": "MiniMax",
-            "sourceName": "MiniMax 社招官网（飞书）",
-            "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/index/position/detail/7641118825673247027",
-            "evidenceUrl": "https://www.minimaxi.com/careers",
-            "firstSeenAt": "2026-05-18",
-            "snapshotDate": "2026-12-28",
-            "status": "open",
-            "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
-          },
-          "questionCategories": [
-            "product",
-            "engineering",
-            "algo_rl",
-            "system"
-          ],
-          "questionFocus": [
-            "全职",
-            "社招",
-            "Agent",
-            "大模型",
-            "前端",
-            "产品策略"
-          ]
-        },
-        {
           "id": "mm_7719810432995395891",
           "title": "AI 模型能力与生态研究实习生",
           "salary": "官方未公开",
