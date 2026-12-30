@@ -3112,6 +3112,45 @@
       "gradient": "from-[#DE1F84] to-[#FD6F32]",
       "jobs": [
         {
+          "id": "mm_7724977073144645931",
+          "title": "大模型客户经理（生命科学方向）",
+          "salary": "官方未公开",
+          "location": "北京/上海",
+          "level": "开放岗位",
+          "tags": [
+            "全职",
+            "社招",
+            "Agent",
+            "大模型",
+            "数据策略"
+          ],
+          "description": "关于这个岗位 我们正在把通用大模型、多模态和 Agent 能力带进医疗和生物制药行业，覆盖研发、临床、注册、医学事务、营销合规、患者服务等全链条场景。你将负责开拓和经营药企、医疗器械企业、CRO、头部医院和医疗信息化客户，推动大模型从试点走",
+          "source": {
+            "company": "MiniMax",
+            "sourceName": "MiniMax 社招官网（飞书）",
+            "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/index/position/detail/7724977073144645931",
+            "evidenceUrl": "https://www.minimaxi.com/careers",
+            "firstSeenAt": "2026-12-30",
+            "snapshotDate": "2026-12-30",
+            "status": "open",
+            "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
+          },
+          "questionCategories": [
+            "data_strategy",
+            "product",
+            "engineering",
+            "algo_rl"
+          ],
+          "questionFocus": [
+            "全职",
+            "社招",
+            "Agent",
+            "大模型",
+            "数据策略",
+            "数据闭环"
+          ]
+        },
+        {
           "id": "mm_7723964196513499442",
           "title": "大模型客户经理（芯片/ 金融 /网安方向）",
           "salary": "官方未公开",
@@ -5152,45 +5191,6 @@
             "company": "MiniMax",
             "sourceName": "MiniMax 社招官网（飞书）",
             "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/index/position/detail/7641148041870117126",
-            "evidenceUrl": "https://www.minimaxi.com/careers",
-            "firstSeenAt": "2026-05-18",
-            "snapshotDate": "2026-12-30",
-            "status": "open",
-            "note": "岗位由 GitHub Actions 从 MiniMax 官方招聘页及其飞书招聘站同步；岗位状态、薪资和 JD 细节以官方页面为准。"
-          },
-          "questionCategories": [
-            "data_strategy",
-            "product",
-            "engineering",
-            "algo_rl"
-          ],
-          "questionFocus": [
-            "全职",
-            "社招",
-            "Agent",
-            "大模型",
-            "算法研究",
-            "数据闭环"
-          ]
-        },
-        {
-          "id": "mm_7641124619067410697",
-          "title": "AGI 服务端资深工程师-Talkie&星野",
-          "salary": "官方未公开",
-          "location": "北京/上海",
-          "level": "高级",
-          "tags": [
-            "全职",
-            "社招",
-            "Agent",
-            "大模型",
-            "算法研究"
-          ],
-          "description": "我们是 MiniMax 产品研发团队。在这里，不只是做 Feature，而是在构建大模型与世界连接的新界面（Interface）、打造 SOTA 模型。 我们正在做的 - 多模态 Agent 矩阵： 打造 MiniMax Agent、海螺视",
-          "source": {
-            "company": "MiniMax",
-            "sourceName": "MiniMax 社招官网（飞书）",
-            "sourceUrl": "https://vrfi1sk8a0.jobs.feishu.cn/index/position/detail/7641124619067410697",
             "evidenceUrl": "https://www.minimaxi.com/careers",
             "firstSeenAt": "2026-05-18",
             "snapshotDate": "2026-12-30",
